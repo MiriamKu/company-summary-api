@@ -6,3 +6,5 @@ requests
 reportlab
 langserve
 openai
+langchain-community
+
