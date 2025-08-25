@@ -4,3 +4,5 @@ langchain
 python-dotenv
 requests
 reportlab
+langserve
+openai
